@@ -1,57 +1,37 @@
 <!DOCTYPE html>
-
 <html>
-
 <head>
-
-    <title>Simple POS System</title>
-
-    <link rel="stylesheet" href="style.css">
-
+    <title>Wynsvield's Gacha Café POS</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-<h1>Welcome to the Canteen</h1>
+<h1>Wynsvield's Gacha Café</h1>
 
 <p>Prices:</p>
-
 <ul>
-
-    <li>Burger - ₱60</li>
-
-    <li>Fries - ₱50</li>
-
-    <li>Fishball - ₱20</li>
-
-    <li>Kikiam - ₱25</li>
-
+    <li>Slime Milk Tea - ₱70</li>
+    <li>Pyro Burger - ₱90</li>
+    <li>Cryo Fries - ₱60</li>
+    <li>Electro Takoyaki - ₱80</li>
 </ul>
 
 <h3>Add Order</h3>
 
 <label>Choice:</label><br>
-
 <select id="item">
-
-    <option value="burger">Burger</option>
-
-    <option value="fries">Fries</option>
-
-    <option value="fishball">Fishball</option>
-
-    <option value="kikiam">Kikiam</option>
-
+    <option value="slime">Slime Milk Tea</option>
+    <option value="pyro">Pyro Burger</option>
+    <option value="cryo">Cryo Fries</option>
+    <option value="electro">Electro Takoyaki</option>
 </select><br>
 
 <label>Quantity:</label><br>
-
 <input type="number" id="qty" value="1"><br>
 
 <button onclick="addOrder()">Add Item</button>
 
 <h3>Orders:</h3>
-
 <ul id="orderList"></ul>
 
 <h3>Total: ₱<span id="total">0</span></h3>
@@ -61,7 +41,6 @@
 <h3>Payment</h3>
 
 <label>Cash:</label><br>
-
 <input type="number" id="cash"><br>
 
 <button onclick="computeChange()">Pay</button>
@@ -71,6 +50,4 @@
 <script src="script.js"></script>
 
 </body>
-
 </html>
-
